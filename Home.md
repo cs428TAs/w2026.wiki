@@ -26,6 +26,6 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird]]     | 0
 2   | [[Whatever]]     | 1
 3   | [[Skynet]]       | 0
-4   | [I-Haul](../../wiki/I-Haul)       | 1
+4   | [I-Haul](../wiki/I-Haul)       | 1
 5   | [[Example]]      | 0
 
