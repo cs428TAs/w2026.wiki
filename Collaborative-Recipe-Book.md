@@ -6,6 +6,6 @@ Have you ever called your friends or family asking for a recipe? Have you ever s
 * Each user can have a library of books with different users, such as one recipe book with family and one with friends
 * Each user can share recipes easily with other users and post them into joint recipe books
 * Recipe books are automatically divided by type of food (dinners, breakfasts, desserts, etc.)
-* Users can be added to different books by people already in the book.
+* Users can be added to different books by people already in the book
 
 Proposed by Elaina Hales
