@@ -1,4 +1,4 @@
-# Collaborative Recipe Book
+# Online Recipe Book
 ## Pitch
 Have you ever called your friends or family asking for a recipe? Have you ever saved the photo of the recipe to your photos, been unable to find it, and had to ask them for the recipe all over again? This project seeks to solve that issue. This online recipe book allows you and your family and friends to save and share recipes into an joint book. It facilitates easy recipe sharing and access, so you never have to wonder where that recipe is again!
 
