@@ -29,3 +29,4 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [I-Haul](../wiki/I%E2%80%90Haul)       | 1
 5   | [[Bin‐Grow!]]    | 1
 6   | [[Example]]      | 0
+7   | [[Online Recipe Book]] | 1
