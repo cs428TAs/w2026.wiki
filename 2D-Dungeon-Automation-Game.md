@@ -1,6 +1,6 @@
 # Dungeon Automation Game
 ## Pitch
-2D top-down, tile-based game in which the player designs a dungeon to defend treasure. Different kinds of heroes will try to make their way to the end of the dungeon to claim the treasure. The player must place traps and obstacles in strategic positions and manage limited resources to stop waves of invading heroes who attempt to reach the treasure.
+2D top-down, tile-based game in which the player designs a dungeon to defend treasure. Different kinds of heroes will try to reach the end of the dungeon to claim the treasure. The player must place traps and obstacles in strategic positions and manage limited resources to stop waves of the invading heroes.
 
 ## Summary of features
 - Heroes move in waves and pathfind to the treasure
