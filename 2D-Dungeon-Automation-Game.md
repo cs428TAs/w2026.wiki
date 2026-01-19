@@ -11,6 +11,6 @@
 - Simple resource production and spending mechanics
 
 ## Possible Architectures
-I am most experienced with web technologies. So a web-based game is preferred.
+I am most experienced with web technologies. So a web-based game is preferred, however I am open to anything.
 
 Proposed by Preston Ford
