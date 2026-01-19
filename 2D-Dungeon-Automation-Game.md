@@ -1,0 +1,16 @@
+# Dungeon Automation Game
+## Pitch
+2D top-down, tile-based game in which the player designs a dungeon to defend treasure. Different kinds of heroes will try to make their way to the end of the dungeon to claim the treasure. The player must place traps and obstacles in strategic positions and manage limited resources to stop waves of invading heroes who attempt to reach the treasure.
+
+## Summary of features
+- Heroes move in waves and pathfind to the treasure
+  - Heroes may dynamically alter their pathfinding in response to placed obstacles
+- Different kinds of heroes with different abilities, stats, and behavior
+- Data-driven trap system with configurable costs, damage, and effects
+- Several different levels with different dungeon layouts
+- Simple resource production and spending mechanics
+
+## Possible Architectures
+I am most experienced with web technologies. So a web-based game is preferred.
+
+Proposed by Preston Ford
