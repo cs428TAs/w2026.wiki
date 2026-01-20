@@ -2,7 +2,7 @@
 
 ## Pitch
 
-It is difficult to stay on task, and to monitor progress or milestones in tasks that can be ambiguous or have multiple parts. I propose a bingo task monitoring system, where users can enter a number of tasks that would fit in a bingo board that have to do with various project they are working on. As various tasks are completed, bingo's will be achieved, and the user could be rewarded. I figured we could also do some gamification with growing plants as a fun reward and it fit in a cute title with the overall bingo theme. 
+It is difficult to stay on task, and to monitor progress or milestones in tasks that can be ambiguous or have multiple parts. I propose a bingo task monitoring system, where users can enter a number of tasks that would fit in a bingo board that have to do with various projects they are working on. As various tasks are completed, bingo's will be achieved, and the user could be rewarded. I figured we could also do some gamification with growing plants as a fun reward and it fit in a cute title with the overall bingo theme. 
 
 ## Features
 
