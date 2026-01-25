@@ -7,3 +7,5 @@ Quilting can be a very complicated process involving lots of math, organization,
   - Different tabs/folders to keep track of different projects
   - Modifiable color groups to easily change/test different color palettes
   - Export quilt design as PNG
+
+Posted by Chris Zaugg
