@@ -44,3 +44,4 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[Restaurant Cafe Passport]] | 1
 20  | [[prereq.me]] | 1
 21  | [[Mining&Crafting]] | 1
+22  | [[Is It Good]] | 0
