@@ -9,5 +9,3 @@ The Bulletin application is a social media site designed to be boring forever. I
 * No "for you" page.
 * Chronological feed.
 * Limited photo sharing (perhaps one photo per post).
-
-Proposed by Samuel Gerlach
