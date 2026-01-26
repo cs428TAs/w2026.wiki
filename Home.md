@@ -40,3 +40,4 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Bulletin]] | 1
 16  | [[Activity Finder]] | 0
 17  | [[Multi-Game Score Keeper]] | 1
+18  | [[F-Deals]] | 0
