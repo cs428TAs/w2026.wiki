@@ -39,5 +39,5 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Strava for Musicians]] | 1
 15  | [[Bulletin]] | 1
 16  | [[Activity Finder]] | 0
-17  | [[Multi-Game Score Keeper]] | 1
+17  | [Multi-Game Score Keeper](https://github.com/cs428TAs/w2026/wiki/Multi%E2%80%90Game-Score-Keeper) | 1
 18  | [[F-Deals]] | 0
