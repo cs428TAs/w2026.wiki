@@ -6,3 +6,5 @@ Independent Tracker has a calendar that has custom event creation, where you cre
 
 # Possible Architectures
 The best would be an app, since most people solely track calendars on their phone nowadays. There is only one user, so no need for specified roles, and full authority granted. Each user has to store a calendar, custom events created with unique fields that can toggle requirement, and a populated spreadsheet in some form or another.
+
+Posted by Jason Brooks
