@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[2D Dungeon Automation Game]] | 1
 9   | [[AI Schedule Organizer]] | 1
 10  | [[LoopIn]] | 0
-11  | [[λTime]] | 1
+11  | [[λTime]] | 0
 12  | [[Quilting Project Organization Tool]] | 1
 13  | [[Music Player]] | 1
 14  | [[Strava for Musicians]] | 1
@@ -42,3 +42,4 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [Multi-Game Score Keeper](https://github.com/cs428TAs/w2026/wiki/Multi%E2%80%90Game-Score-Keeper) | 1
 18  | [[F-Deals]] | 0
 19  | [[Restaurant Cafe Passport]] | 1
+19  | [[prereq.me]] | 1
