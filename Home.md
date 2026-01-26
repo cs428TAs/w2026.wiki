@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Bin‐Grow!]]    | 1
 6   | [[Example]]      | 0
 7   | [[Online Recipe Book]] | 1
-8   | [[2D Dungeon Automation Game]] | 1
+8   | [[2D Dungeon Automation Game]] | 2
 9   | [[AI Schedule Organizer]] | 1
 10  | [[LoopIn]] | 0
 11  | [[λTime]] | 0
