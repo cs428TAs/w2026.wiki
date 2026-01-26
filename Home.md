@@ -47,3 +47,4 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Is It Good]] | 0
 23  | [[Independent Tracker]] | 1
 24  | [[AI Audio Transcriber]] | 0
+25  | [[Flashcards]] | 0
