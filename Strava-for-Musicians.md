@@ -1,0 +1,14 @@
+# Strava for Musicians
+## Pitch
+If you play a musical instrument it is sometimes hard to keep track of your progress throughout the week. You can take videos but it is a pain finding those videos in your camera roll and listening to them. It would be nice to have a place to keep track of your progress with daily written reports, audio files, and videos. It would also be fun to be able to connect to other musician friends and see their progress day by day.
+
+## Summary of Features
+* A way to set goals of what pieces you're working on (and specific week by week goals of what measures)
+* Ability to select what piece and specific measures you practiced daily and the duration of time you practiced them
+* Add audio recordings of music
+* Add videos of music
+* Specify what instrument you're practicing 
+* Be able to select feed based on instrument
+* (Optional) Use AI to listen to videos/audio recordings of practice and give suggestions to musicians
+
+Proposed by Tessa Andersen
