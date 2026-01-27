@@ -12,3 +12,7 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 * (Optional) Use AI to listen to videos/audio recordings of practice and give suggestions to musicians
 
 Proposed by Tessa Andersen
+
+## Organizational Chart
+
+<img width="643" height="572" alt="CS428_ORG_CHART" src="https://github.com/user-attachments/assets/87607a83-3e26-4cf4-a0f6-61ae817fe557" />
