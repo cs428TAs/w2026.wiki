@@ -18,6 +18,6 @@ Proposed by Eli Barton
 
 # Roles and Responsibilities 
 
-#Deliverables
+# Deliverables
 
-#Status Reports
+# Status Reports
