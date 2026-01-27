@@ -12,3 +12,8 @@ Proposed by Eli Barton
 * Sam Redd (Software Engineer)
 * Jared Bake (Software Engineer)
 * Sam Jones (Software Engineer)
+
+# Org Chart
+
+
+# Roles and Responsibilities 
