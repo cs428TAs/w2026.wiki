@@ -7,7 +7,7 @@ Proposed by Eli Barton
 
 
 # Team Members
-* Eli Barton (Chief Architect)
+* Eli Barton (Chief Architect/QA)
 * Niranjan Dawadi (Project Manager)
 * Sam Redd (Software Engineer)
 * Jared Bake (Software Engineer)
