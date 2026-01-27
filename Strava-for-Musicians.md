@@ -15,4 +15,5 @@ Proposed by Tessa Andersen
 
 ## Organizational Chart
 
-<img width="643" height="572" alt="CS428_ORG_CHART" src="https://github.com/user-attachments/assets/87607a83-3e26-4cf4-a0f6-61ae817fe557" />
+<img width="643" height="537" alt="CS428_ORG_CHART" src="https://github.com/user-attachments/assets/85129b29-1b7a-4215-a08c-da56f2902b56" />
+
