@@ -23,28 +23,31 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                   | # of members
 ----|---------------------------|----------------------------
-1   | [[Frasgird]]     | 0
-2   | [[Whatever]]     | 1
-3   | [[Skynet]]       | 0
-4   | [I-Haul](../wiki/I%E2%80%90Haul)       | 1
-5   | [[Bin‐Grow!]]    | 1
-6   | [[Example]]      | 0
-7   | [[Online Recipe Book]] | 1
-8   | [[2D Dungeon Automation Game]] | 1
-9   | [[AI Schedule Organizer]] | 1
-10  | [[LoopIn]] | 0
-11  | [[λTime]] | 0
-12  | [[Quilting Project Organization Tool]] | 1
-13  | [[Music Player]] | 1
-14  | [[Strava for Musicians]] | 1
-15  | [[Bulletin]] | 1
-16  | [[Activity Finder]] | 0
-17  | [Multi-Game Score Keeper](https://github.com/cs428TAs/w2026/wiki/Multi%E2%80%90Game-Score-Keeper) | 1
-18  | [[F-Deals]] | 0
-19  | [[Restaurant Cafe Passport]] | 1
-20  | [[prereq.me]] | 1
-21  | [[Mining&Crafting]] | 1
-22  | [[Is It Good]] | 0
-23  | [[Independent Tracker]] | 1
-24  | [[AI Audio Transcriber]] | 0
-25  | [[Flashcards]] | 0
+1   | [[2D Dungeon Automation Game]]  | 6
+2   | [[AI Audio Transcriber]]    | 5
+3   | [[Flashcards]]              | 5
+4   | [I-Haul](../wiki/I%E2%80%90Haul) | 5
+5   | [[Online Recipe Book]]      | 8
+6   | [[prereq.me]]               | 5
+7   | [[Strava for Musicians]]    | 7
+∞   | DROPPED                          | -         
+8   | ~~[[Frasgird]]~~            | 0
+9   | ~~[[Whatever]]~~            | 0
+10  | ~~[[Skynet]]~~              | 0
+11  | ~~[[Bin‐Grow!]]~~           | 0
+12  | ~~[[Example]]~~             | 0
+13  | ~~[[Online Recipe Book]]~~  | 0
+14  | ~~[[AI Schedule Organizer]]~~  | 0
+15  | ~~[[LoopIn]]~~.             | 0
+16  | ~~[[λTime]]~~               | 0
+17  | ~~[[Quilting Project Organization Tool]]~~ | 0
+18  | ~~[[Music Player]]~~        | 0
+19  | ~~[[Bulletin]]~~            | 0
+20  | ~~[[Activity Finder]]~~     | 0
+21  | ~~[Multi-Game Score Keeper](https://github.com/cs428TAs/w2026/wiki/Multi%E2%80%90Game-Score-Keeper)~~ | 0
+22  | ~~[[F-Deals]]~~             | 0
+23  | ~~[[Restaurant Cafe Passport]]~~ | 0
+24  | ~~[[prereq.me]]~~           | 0
+25  | ~~[[Mining&Crafting]]~~.    | 0
+26  | ~~[[Is It Good]]~~          | 0
+27  | ~~[[Independent Tracker]]~~ | 0
