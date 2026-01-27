@@ -3,3 +3,6 @@ I-Haul is built around a simple but powerful idea: making freight delivery as ea
 Businesses can quickly post delivery jobs, while drivers browse available hauls and choose the ones that fit their route and schedule. The platform is designed to be straightforward, fair, and flexible for both sides, removing unnecessary middlemen and making the process more efficient.
 
 Proposed by Eli Barton
+
+
+# Team Members
