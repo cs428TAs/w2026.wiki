@@ -17,7 +17,7 @@ Proposed by Eli Barton
 
 
 # Roles and Responsibilities 
-|Chief Architect||design| 
+|Chief Architect|design| 
 
 # Deliverables
 
