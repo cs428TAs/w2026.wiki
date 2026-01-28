@@ -20,9 +20,9 @@ Proposed by Eli Barton
 # Roles and Responsibilities 
 | Role | Responsibilities  |
 |----------|----------|
-| Chief Architect | In charge of software design (front and back end), formatting, and syntax standardization. In charge of ensuring all features work together and are implementable.   | 
-| Project Manager | In charge of receiving updates from the software engineers on projects. In charge of giving big picture ideas. In charge of getting feedback from the Chief Architect on whether a feature is possible.  |
-| Software Engineer | Receives direction from the Chief Architect on how to implement features. In charge of implementing features (full-stack). In charge of reviewing other software engineers' code to see if it adheres to set standards.|
+| Chief Architect | In charge of software design (front and back end), formatting, and syntax standardization. In charge of ensuring all features work together and are implementable. Can assist software engineers if needed.  | 
+| Project Manager | In charge of receiving updates from the software engineers on projects. In charge of giving big picture ideas. In charge of getting feedback from the Chief Architect on whether a feature is possible. Can assist software engineers if needed.  |
+| Software Engineer | Receives direction from the Chief Architect on how to implement features. In charge of implementing features (full-stack). In charge of reviewing other software engineers' code to see if it adheres to set standards. In charge of reporting progress to the project manager.|
 | QA | In charge of reviewing all code changes to see if it meets standards and are functioning |
 
 # Deliverables
