@@ -19,7 +19,7 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 ## Responsibilities
 | Role | Activites / Deliverables | Gatekeeper Authority | Management/Communication Lines |
 | :--- | :--- | :--- | :--- |
-| Project Manager ||||
+| Project Manager | <ul><li>Create project timeline </li> <li> Divide high-level goals into tasks </li><li> Identify blockers </li><li> Complete progress reports </li><li> Assist other roles </li> | <ul><li> Final approval on feature completions and product deployments </li></ul> | <ul><li> Chief Architect: Align design with timeline, ensure design consistency </li><li> Engineers: Set task priorities and track progress </li><li> QA/DevOps: Coordinate releases </li> |
 | Chief Architect ||||
 | QA/DevOps ||||
 | Frontend Engineer ||||
