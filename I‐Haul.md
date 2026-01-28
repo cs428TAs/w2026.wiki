@@ -14,12 +14,13 @@ Proposed by Eli Barton
 * Sam Jones (Software Engineer)
 
 # Org Chart
+<img width="706" height="479" alt="Screenshot 2026-01-27 at 5 43 42 PM" src="https://github.com/user-attachments/assets/4c4007e3-8b26-42a5-abdf-22248717d936" />
 
 
 # Roles and Responsibilities 
 | Role | Responsibilities  |
 |----------|----------|
-| Chief Architect | In charge of the design of the software (front and back end), formatting, and syntax standardization. In charge of making sure all features work together and are possible to implement.   | 
+| Chief Architect | In charge of software design (front and back end), formatting, and syntax standardization. In charge of ensuring all features work together and are implementable.   | 
 | Project Manager | In charge of receiving updates from the software engineers on projects. In charge of giving big picture ideas. In charge of getting feedback from the Chief Architect on whether a feature is possible.  |
 | Software Engineer | Receives direction from the Chief Architect on how to implement features. In charge of implementing features (full-stack). In charge of reviewing other software engineers' code to see if it adheres to set standards.|
 | QA | In charge of reviewing all code changes to see if it meets standards and are functioning |
