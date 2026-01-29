@@ -56,9 +56,12 @@ Done
 * Communicate with the Backend APIs to fetch and send deck and flashcard data.
 ### Backend Engineer: Mona
 * Server-Side Logic & APIs
-* Develop the core server-side logic and RESTful APIs to handle all application requests.
-* Implement the business logic for managing decks (CRUD) and the practice features (progress, shuffling).
+* Build and maintain the REST API endpoints that the frontend will call
+* Handle requests for creating, reading, updating, and deleting flashcard decks
+* Implement the shuffle algorithm and track user progress through card sets
 * Service Integration
-* Manage the file storage and retrieval mechanism for image uploads (likely using an AWS service like S3).
-* Interact with the database to persist and retrieve all application data.
-* Implement user authentication and deck sharing logic for potential features.
+* Work with Jacob to design how data flows between the application and database
+* Write the logic that saves and retrieves decks, cards, and user progress
+* Handle image uploads and storage (probably using something like AWS S3 or similar cloud storage)
+* Connect all the pieces between the frontend and database
+* Deliverables responsible: API docs for Deliverable #5 (architecture/design documents), Test suite for Deliverable #6 (test plan), Working API for Deliverables #7, #8, and #9 (the demos)
