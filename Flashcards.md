@@ -32,11 +32,13 @@ Done
 * Coordinate with stakeholders to ensure the final product meets the simple, user-friendly flashcard app objective.
 ### Chief Architect: Max
 * Technical Design & Standards
+* Responsible for Deliverables 5 & 6 (architecture, design, testing, and SQA)
 * Define the overall architecture for the application, ensuring it supports image uploads and the required CRUD operations for decks.
 * Make high-level design choices regarding the integration of Next.js for the frontend and AWS for hosting/services.
 * Set technical standards for code quality, security, and performance across the entire application stack.
 * System Integration
 * Oversee the design of the APIs and how the Frontend, Backend, and DB systems interact to manage flashcard and image data.
+* Has approval authority over changes to the chosen technology stack.
 ### Database Administrator/Developer: Jacob
 * Design & Implementation
 * Design the relational database schema to efficiently store flashcard terms, definitions, associated images, and user progress/usage data (for potential features).
