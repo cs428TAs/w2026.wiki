@@ -4,12 +4,14 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 ## Summary of Features
 * A way to set goals of what pieces you're working on (and specific week by week goals of what measures)
-* Ability to select what piece and specific measures you practiced daily and the duration of time you practiced them
+* Ability to select what piece and specific measures with tempo you practiced daily and the duration of time you practiced them
 * Add audio recordings of music
 * Add videos of music
 * Specify what instrument you're practicing 
 * Be able to select feed based on instrument
-* (Optional) Use AI to listen to videos/audio recordings of practice and give suggestions to musicians
+* Be able to see nearby upcoming concerts and performances
+* On strava you can add predefined routes for runs, so maybe we have a way to add daily practice goals aka 'routes'
+* (Optional) Use AI to listen to videos/audio recordings of practice and give suggestions to musicians (track things like tempo, mistakes made, etc.)
 
 Proposed by Tessa Andersen
 
