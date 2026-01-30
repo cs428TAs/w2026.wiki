@@ -14,7 +14,7 @@
 I am most experienced with web technologies. So a web-based game is preferred, however I am open to anything.
 
 Team Members:
-Preston Ford
+Preston Ford\n
 Chris Zaugg
 Alex Burgges
 Matt Feist
