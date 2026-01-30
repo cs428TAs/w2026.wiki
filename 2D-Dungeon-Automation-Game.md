@@ -2,6 +2,10 @@
 ## Pitch
 2D top-down, tile-based game in which the player designs a dungeon to defend treasure. Different kinds of heroes will try to reach the end of the dungeon to claim the treasure. The player must place traps and obstacles in strategic positions and manage limited resources to stop waves of the invading heroes.
 
+## Inspiration
+Tiny Heroes is an old iOS game that you can't get anymore. Our game is based on the same concept
+https://www.youtube.com/watch?v=asBXW6M1BA4
+
 ## Summary of features
 - Heroes move in waves and pathfind to the treasure
   - Heroes may dynamically alter their pathfinding in response to placed obstacles
