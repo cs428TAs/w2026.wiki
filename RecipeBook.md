@@ -33,7 +33,7 @@ That's this wiki. We will continue to keep it updated as time passes. 😄
 
 ### Deliverable 2 - Org Chart
 
-[insert orgchart here]
+[[Deliverable 2 RecipeBook]]
 
 ## Status Checks
 
