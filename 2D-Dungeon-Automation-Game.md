@@ -37,5 +37,5 @@ Tyler Driggs - Audio Director
 | Chief Architect    |                                                |
 | Quality Assurance |                                                 |
 | Audio Director |                                                     |
-| UI/UX Design |Designs user flow, interfaces, and usability. flow,  |
+| UI/UX Design |Designs user flow, interfaces, and usability. |
  
