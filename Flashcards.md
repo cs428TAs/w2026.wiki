@@ -23,13 +23,12 @@ Done
 
 ### Project Manager: Landon
 * Project Planning & Execution
-* Develop and maintain the project plan for the flashcard application, including the timeline for implementing core features (deck management, practice mode) and potential features (user accounts, sharing).
-* Track project progress against milestones and adjust the schedule as necessary, especially for the image upload and storage implementation.
-* Manage the project budget and resource allocation.
-* Coordination & Stakeholder Management
+* Big picture plans and requirements (Deliverable 3), adjusting scheduling demands/features as needed.
+* Responsible for Demos (Deliverables 7, 8, 9)
+* Establishing user stories/tasks for all team members
+* Manage Status Reports and ensure all team members are contributing
 * Serve as the primary point of contact for all team members (Architect, DB, Frontend, Backend).
 * Facilitate regular team meetings (e.g., stand-ups, retrospectives).
-* Coordinate with stakeholders to ensure the final product meets the simple, user-friendly flashcard app objective.
 ### Chief Architect: Max
 * Technical Design & Standards
 * Responsible for Deliverables 5 & 6 (architecture, design, testing, and SQA)
