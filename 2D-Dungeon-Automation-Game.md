@@ -15,6 +15,7 @@ https://www.youtube.com/watch?v=asBXW6M1BA4
 - Simple resource production and spending mechanics
 
 ## Team Organization
+<img width="651" height="391" alt="OrgChart" src="https://github.com/user-attachments/assets/e024ca01-908a-4631-a1ec-3fc2eed850ed" />
 Team Members:
 
 Preston Ford - Project Manager
