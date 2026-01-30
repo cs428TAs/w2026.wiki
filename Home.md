@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[AI Audio Transcriber]]    | 5
 3   | [[Flashcards]]              | 5
 4   | [I-Haul](../wiki/I%E2%80%90Haul) | 5
-5   | [[Online Recipe Book]]      | 8
+5   | [[RecipeBook]]      | 8
 6   | [[prereq.me]]               | 5
 7   | [[Strava for Musicians]]    | 7
 ∞   | DROPPED                          | -         
