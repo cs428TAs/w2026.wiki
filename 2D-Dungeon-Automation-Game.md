@@ -21,7 +21,7 @@ Preston Ford - Project Manager
 
 Chris Zaugg - Chief Architect
 
-Alex Burgges - Art Director
+Alex Burgess - Art Director
 
 Matt Feist - UI/UX
 
