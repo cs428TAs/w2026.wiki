@@ -13,4 +13,10 @@
 ## Possible Architectures
 I am most experienced with web technologies. So a web-based game is preferred, however I am open to anything.
 
-Proposed by Preston Ford
+Team Members:
+Preston Ford
+Chris Zaugg
+Alex Burgges
+Matt Feist
+Jason Brooks
+Tyler Driggs
