@@ -30,3 +30,12 @@ Matt Feist - UI/UX
 Jason Brooks - QA/Software Testing
 
 Tyler Driggs - Audio Director
+
+| Roles             | Descriptions                                   |
+| :---------------- | :-------------------------------------------- |
+| Project lead                                                       |
+| Chief Architect                                                    |
+| Quality Assuranc                                                   |
+| Audio Director                                                     |
+| UI/UX Designe Designs user flow, interfaces, and usability. flow,  |
+ 
