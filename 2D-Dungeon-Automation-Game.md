@@ -14,6 +14,7 @@
 I am most experienced with web technologies. So a web-based game is preferred, however I am open to anything.
 
 Team Members:
+
 Preston Ford - Project Manager
 
 Chris Zaugg - Chief Architect
