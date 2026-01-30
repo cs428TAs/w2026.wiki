@@ -1,4 +1,4 @@
-# Online Recipe Book
+# RecipeBook
 ## Pitch
 Have you ever called your friends or family asking for a recipe? Have you ever saved the photo of the recipe to your photos, been unable to find it, and had to ask them for the recipe all over again? This project seeks to solve that issue. This online recipe book allows you and your family and friends to save and share recipes into an joint book. It facilitates easy recipe sharing and access, so you never have to wonder where that recipe is again!
 
@@ -22,29 +22,18 @@ Tyler Chartrand,
 Eric Leech
 
 ## Source Code
-For team member convenience here's the repo with the source code.
+For team member convenience here's the repo with the source code. Note: Repo does not exist yet, to be added.
 [insert link here]
 
 ## Deliverables
 
 ### Deliverable 1 - Wiki Setup
 
-That's this wiki.
+That's this wiki. We will continue to keep it updated as time passes. 😄 
 
 ### Deliverable 2 - Org Chart
 
 [insert orgchart here]
-
-#### Roles with Descriptions
-
-<details>
-<summary>Project Manager - Elinor Clark</summary>
-
-- Item 1
-- Item 2
-- You can add code, images, or text here.
-
-</details>
 
 ## Status Checks
 
