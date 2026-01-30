@@ -15,8 +15,13 @@ I am most experienced with web technologies. So a web-based game is preferred, h
 
 Team Members:
 Preston Ford - Project Manager
+
 Chris Zaugg - Chief Architect
+
 Alex Burgges - Art Director
+
 Matt Feist - UI/UX
+
 Jason Brooks - QA/Software Testing
+
 Tyler Driggs - Audio Director
