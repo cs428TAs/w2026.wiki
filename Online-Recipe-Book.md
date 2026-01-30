@@ -46,6 +46,11 @@ That's this wiki.
 
 </details>
 
+## Status Checks
+
+### Status Check 1
+There wasn't a status check 1 this semester because of the lost monday. :)
+
 
 
 
