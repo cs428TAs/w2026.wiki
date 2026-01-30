@@ -14,9 +14,7 @@ https://www.youtube.com/watch?v=asBXW6M1BA4
 - Several different levels with different dungeon layouts
 - Simple resource production and spending mechanics
 
-## Possible Architectures
-I am most experienced with web technologies. So a web-based game is preferred, however I am open to anything.
-
+## Team Organization
 Team Members:
 
 Preston Ford - Project Manager
