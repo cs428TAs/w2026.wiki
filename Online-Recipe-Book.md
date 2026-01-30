@@ -9,3 +9,44 @@ Have you ever called your friends or family asking for a recipe? Have you ever s
 * Users can be added to different books by people already in the book
 
 Proposed by Elaina Hales
+
+## Team Members
+
+Elinor Clark, 
+Elaina Hales, 
+Carly Andelin, 
+Jordan Brockbank, 
+Ben Hall, 
+Nic Samson, 
+Tyler Chartrand, 
+Eric Leech
+
+## Source Code
+For team member convenience here's the repo with the source code.
+[insert link here]
+
+## Deliverables
+
+### Deliverable 1 - Wiki Setup
+
+That's this wiki.
+
+### Deliverable 2 - Org Chart
+
+[insert orgchart here]
+
+#### Roles with Descriptions
+
+<details>
+<summary>Project Manager - Elinor Clark</summary>
+
+- Item 1
+- Item 2
+- You can add code, images, or text here.
+
+</details>
+
+
+
+
+
