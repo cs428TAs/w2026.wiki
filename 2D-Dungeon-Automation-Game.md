@@ -33,9 +33,9 @@ Tyler Driggs - Audio Director
 
 | Roles             | Descriptions                                   |
 | :---------------- | :-------------------------------------------- |
-| Project lead                                                       |
-| Chief Architect                                                    |
-| Quality Assuranc                                                   |
-| Audio Director                                                     |
-| UI/UX Designe Designs user flow, interfaces, and usability. flow,  |
+| Project lead        |                                               |
+| Chief Architect    |                                                |
+| Quality Assurance |                                                 |
+| Audio Director |                                                     |
+| UI/UX Design |Designs user flow, interfaces, and usability. flow,  |
  
