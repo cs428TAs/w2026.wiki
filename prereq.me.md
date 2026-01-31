@@ -23,4 +23,4 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 | Chief Architect ||||
 | QA/DevOps ||||
 | Frontend Engineer |<ul><li>Develops and maintains frontend code</li></ul> | <ul><li>Makes decisions about frontend implementation</li></ul> | <ul><li>Project Manager: Updates PM on priorities and progress</li><li>Chief Architect: Collaborates to meet design and architectural specs</li><li>QA/DevOps: Coordinates to verify functionality, resolve issues, and support deployment</li><li>Backend Engineer: Communicates to connect frontend and backend code</li></ul>|
-| Backend Engineer ||||
+| Backend Engineer |<ul><li>Builds and maintains backend services and APIs</li></ul> | <ul><li>Decides backend design and data models</li></ul> | <ul><li>Project Manager: Shares progress and priorities</li><li>Chief Architect: Aligns with architecture</li><li>QA/DevOps: Supports testing and deployment</li><li>Frontend Engineer: Coordinates API and data needs</li></ul>|
