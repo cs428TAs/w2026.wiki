@@ -33,7 +33,7 @@ Tyler Driggs - Audio Director
 
 | Roles             | Descriptions                                   |
 | :---------------- | :-------------------------------------------- |
-| Project lead        |                                               |
+| Project Manager |Coordinates efforts between each of the team members|
 | Chief Architect    |Determines the layout, design, and interfaces of the system|
 | Art Director |                                                 |
 | Quality Assurance |                                                 |
