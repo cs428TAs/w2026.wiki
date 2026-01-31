@@ -12,14 +12,15 @@ Proposed by Elaina Hales
 
 ## Team Members
 
-Elinor Clark, 
-Elaina Hales, 
-Carley Andelin, 
-Jordan Brockbank, 
-Ben Hall, 
-Nic Samson, 
-Tyler Chartrand, 
-Eric Leech
+* Carley Andelin
+* Jordan Brockbank
+* Tyler Chartrand
+* Elinor Clark
+* Elaina Hales
+* Ben Hall
+* Eric Leech
+* Nic Samson
+
 
 ## Source Code
 For team member convenience here's the repo with the source code. Note: Repo does not exist yet, to be added.
