@@ -1,7 +1,15 @@
 # AI Audio Transcriber
 ## Pitch
 
-An AI audio transcriber that transcribe any audio content especially interviews, podcasts, and talks into text files. The transcriber will transcribes the audio context into both original--in the raw state-- and a refine state, which cleans the content by refining it to remove any filler words or repeated hesitations when they add no meaning but keeps the speakers tome, intent, and nuance intact. 
+An AI audio transcriber that transcribes any audio content (especially interviews, podcasts, and talks) into text files. The transcriber will transcribe the audio context into both the raw output and a more refined state, which cleans the content by refining it to remove any filler words or repeated hesitations while retaining the speakers tone, intent, and nuance. 
+
+## Deliverables
+
+### Deliverable 1
+If you're seeing this, the wiki page exists.
+
+### Deliverable 2
+[Org chart](https://github.com/cs428TAs/w2026/wiki/AI-Transcriber-Roles-&-Responsibilities)
 
 ## Summary of features
 * An end-to-end, multi-agent pipeline that turns raw interview audio into structured qualitative insights. The system:
