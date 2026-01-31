@@ -37,6 +37,6 @@ Tyler Driggs - Audio Director
 | Chief Architect    |Determines the layout, design, and interfaces of the system|
 | Art Director |Designs the sprites and animations for heros, defenders, and buildings|
 | Quality Assurance |                                                 |
-| Audio Director |                                                     |
+| Audio Director | Designs and implements the audio, SFX, and music.                                                    |
 | UI/UX Design |Designs user flow, interfaces, and usability. |
  
