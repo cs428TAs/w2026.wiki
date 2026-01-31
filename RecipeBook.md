@@ -23,7 +23,7 @@ Eric Leech
 
 ## Source Code
 For team member convenience here's the repo with the source code. Note: Repo does not exist yet, to be added.
-[insert link here]
+[RecipeBook repo](https://github.com/tychart/recipebook/tree/main)
 
 ## Deliverables
 
