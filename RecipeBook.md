@@ -14,7 +14,7 @@ Proposed by Elaina Hales
 
 Elinor Clark, 
 Elaina Hales, 
-Carly Andelin, 
+Carley Andelin, 
 Jordan Brockbank, 
 Ben Hall, 
 Nic Samson, 
