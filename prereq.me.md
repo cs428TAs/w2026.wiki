@@ -22,5 +22,5 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 | Project Manager | <ul><li>Create project timeline </li> <li> Divide high-level goals into tasks </li><li> Identify blockers </li><li> Complete progress reports </li><li> Assist other roles </li> | <ul><li> Final approval on feature completions and product deployments </li></ul> | <ul><li> Chief Architect: Align design with timeline, ensure design consistency </li><li> Engineers: Set task priorities and track progress </li><li> QA/DevOps: Coordinate releases </li> |
 | Chief Architect ||||
 | QA/DevOps ||||
-| Frontend Engineer ||||
+| Frontend Engineer |<ul><li>Develops and maintains frontend code</li></ul> | <ul><li>Makes decisions about frontend implementation</li></ul> | <ul><li>Project Manager: Updates PM on priorities and progress</li><li>Chief Architect: Collaborates to meet design and architectural specs</li><li>QA/DevOps: Coordinates to verify functionality, resolve issues, and support deployment</li><li>Backend Engineer: Communicates to connect frontend and backend code</li></ul>|
 | Backend Engineer ||||
