@@ -30,8 +30,8 @@ Done
 
 ### Project Manager: Landon
 * Project Planning & Execution
-* Big picture plans and requirements (Deliverable 3), adjusting scheduling demands/features as needed.
-* Responsible for Demos (Deliverables 7, 8, 9)
+* Big picture plans and requirements (Deliverables 3 and 4), adjusting scheduling demands/features as needed.
+* Responsible for performing Demos (Deliverables 7, 8, 9)
 * Establishing user stories/tasks for all team members
 * Manage Status Reports and ensure all team members are contributing
 * Serve as the primary point of contact for all team members (Architect, DB, Frontend, Backend).
