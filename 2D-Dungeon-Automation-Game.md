@@ -39,4 +39,5 @@ Tyler Driggs - Audio Director
 | Quality Assurance |Ensures the the user facing elements work, and that internal systems are free of bugs| 
 | Audio Director |Designs and implements the audio, SFX, and music.|
 | UI/UX Design |Designs user flow, interfaces, and usability. |
+| Developer |Focuses on implementing the internal code of the systems|
  
