@@ -47,11 +47,12 @@ Done
 * Has approval authority over changes to the chosen technology stack.
 ### Database Administrator/Developer: Jacob
 * Design & Implementation
-* Design the relational database schema to efficiently store flashcard terms, definitions, associated images, and user progress/usage data (for potential features).
-* Implement and maintain the database system on the chosen platform (likely within AWS ecosystem).
-* Data Management
-* Ensure data integrity and security for all flashcard content, especially image uploads.
+* Design the relational database schema to efficiently store flashcard terms, definitions, associated images, and user progress/usage data.
+* Implement and maintain the database system on the chosen platform.
+* Data management and security - store user data, sensitive or otherwise, properly.
+* Ensure security and consistency for all flashcard content, especially image uploads.
 * Optimize database queries for fast loading and management of decks during the practice mode (shuffle, flip, next/previous).
+* Facilitate ease-of-transition, if needed, between database structures. Encourage database agnosticism in code. 
 ### Frontend Engineer: Mark
 * User Interface (UI) Development
 * Develop the client-side application using Next.js.
