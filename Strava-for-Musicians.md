@@ -13,7 +13,16 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 * On strava you can add predefined routes for runs, so maybe we have a way to add daily practice goals aka 'routes'
 * (Optional) Use AI to listen to videos/audio recordings of practice and give suggestions to musicians (track things like tempo, mistakes made, etc.)
 
-Proposed by Tessa Andersen
+## Team Members
+
+* Tessa Andersen
+* Foster Curtis
+* Jocelynn Esquerra
+* Sam Gerlach
+* Colby Johnson
+* Hudson Stohl
+* Kona Vainerere
+
 
 ## Organizational Chart
 
