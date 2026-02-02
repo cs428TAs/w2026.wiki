@@ -7,11 +7,11 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 (Note: the purpose of prereq.me is not to store *explanations* of concepts; it's just to show what concepts are out there and how they're related. It might recommend ways to learn those concepts, but it's mainly a way to organize and scaffold self-directed learning.)
 
 ## Team Members
-- Andrew Slade
+- Matthew Bailey
 - Austin Beckstead
 - Jordan Johns
-- Matthew Bailey
 - Shayla McMillan
+- Andrew Slade
 
 ## Organization Chart
 <img width="720" height="596" alt="Screenshot 2026-01-27 at 10 33 46 PM" src="https://github.com/user-attachments/assets/4fe78722-d817-459e-960e-42489e77ee8c" />
