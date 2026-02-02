@@ -1,4 +1,15 @@
 # Strava for Musicians
+
+## Team Members
+
+* Tessa Andersen
+* Foster Curtis
+* Jocelyn Esquerra
+* Sam Gerlach
+* Colby Johnson
+* Hudson Stohl
+* Kona Vainerere
+
 ## Pitch
 If you play a musical instrument it is sometimes hard to keep track of your progress throughout the week. You can take videos but it is a pain finding those videos in your camera roll and listening to them. It would be nice to have a place to keep track of your progress with daily written reports, audio files, and videos. It would also be fun to be able to connect to other musician friends and see their progress day by day.
 
@@ -13,15 +24,6 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 * On strava you can add predefined routes for runs, so maybe we have a way to add daily practice goals aka 'routes'
 * (Optional) Use AI to listen to videos/audio recordings of practice and give suggestions to musicians (track things like tempo, mistakes made, etc.)
 
-## Team Members
-
-* Tessa Andersen
-* Foster Curtis
-* Jocelyn Esquerra
-* Sam Gerlach
-* Colby Johnson
-* Hudson Stohl
-* Kona Vainerere
 
 
 ## Organizational Chart
