@@ -25,3 +25,12 @@ If you're seeing this, the wiki page exists.
 1. > Produces both short and long summaries.
 1. > Extracts 3–6 themed insights with representative quotes.
 1. > Suggests clarifying and probing
+
+## Notes — 02.02.26
+- Python script that can be run as an executable
+- Launched from the command line with a simple CLI interface
+- Use a lightweight framework as the foundation
+  - Clearly explains how LLMs can be plugged in and swapped out
+  - Designed for “plug-and-play” experimentation and extension
+- Have first command line gui for 1st demo
+- This week: everyone should get their own agents running using the framework shared in Discord
