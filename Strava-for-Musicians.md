@@ -17,7 +17,7 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 * Tessa Andersen
 * Foster Curtis
-* Jocelynn Esquerra
+* Jocelyn Esquerra
 * Sam Gerlach
 * Colby Johnson
 * Hudson Stohl
