@@ -7,11 +7,11 @@ Proposed by Eli Barton
 
 
 # Team Members
+* Jared Bake (Software Engineer)
 * Eli Barton (Chief Architect/QA)
 * Niranjan Dawadi (Project Manager)
-* Sam Redd (Software Engineer)
-* Jared Bake (Software Engineer)
 * Sam Jones (Software Engineer)
+* Sam Redd (Software Engineer)
 
 # Org Chart
 <img width="706" height="479" alt="Screenshot 2026-01-27 at 5 43 42 PM" src="https://github.com/user-attachments/assets/4c4007e3-8b26-42a5-abdf-22248717d936" />
