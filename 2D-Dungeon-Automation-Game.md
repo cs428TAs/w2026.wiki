@@ -1,4 +1,13 @@
 # Dungeon Automation Game
+## Team Members
+
+* Jason Brooks
+* Alex Burgess
+* Tyler Driggs
+* Matt Feist
+* Preston Ford
+* Chris Zaugg
+
 ## Pitch
 2D top-down, tile-based game in which the player designs a dungeon to defend treasure. Different kinds of heroes will try to reach the end of the dungeon to claim the treasure. The player must place traps and obstacles in strategic positions and manage limited resources to stop waves of the invading heroes.
 
