@@ -32,14 +32,16 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 ### Chief Architect
 * Final say on design decisions
+* Designs interactions between frontend and backend
 * Manages and tests display for users
+* will be working on frontend with kona
 
 ### Project Manager
 * Manages communications and organization in group
 * Turns in status reports for team
 
 ### Frontend UI/UX
-* Implements design of frontend from Chief architect
+* Implements design of frontend
 * Helps collaborate with design decisions
 * Implements testing of frontend
 
@@ -48,6 +50,7 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 ### Backend 2
 * Focuses on testing of backend
+* also helps with backend code
 
 ### Research (websockets)
 * Looks into best practices for using websocket for communication between server and client
