@@ -13,10 +13,11 @@ Quizlet doesn't let you upload images without a subscription, AnkiWeb is too min
 - Save deck usage and progress
 
 ## Team Members
-- Mark Brede*
+- Mark Brede
 - Maxwell Prisbrey
 - Jacob Stevenson
 - Mona Ueno
+- Landon Whitaker
 
 # Source Code
 [TODO]
