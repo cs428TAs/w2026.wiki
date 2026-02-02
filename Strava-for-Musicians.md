@@ -30,3 +30,29 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 <img width="643" height="537" alt="CS428_ORG_CHART" src="https://github.com/user-attachments/assets/85129b29-1b7a-4215-a08c-da56f2902b56" />
 
+### Chief Architect
+* Final say on design decisions
+* Manages and tests display for users
+
+### Project Manager
+* Manages communications and organization in group
+* Turns in status reports for team
+
+### Frontend UI/UX
+* Implements design of frontend from Chief architect
+* Helps collaborate with design decisions
+* Implements testing of frontend
+
+### Backend 1
+* Manages and designs database and backend code
+
+### Backend 2
+* Focuses on testing of backend
+
+### Research (websockets)
+* Looks into best practices for using websocket for communication between server and client
+* Implements websocket communication
+
+### Research (AI)
+* Researchers and decides API to use for AI features in app
+* Decides how to integrate AI seamlessly into app
