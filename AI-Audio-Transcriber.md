@@ -5,11 +5,11 @@ An AI audio transcriber that transcribes any audio content (especially interview
 
 ## Team Members
 
-- Kennion Black
-- Solo Pobee
-- Livy Leavitt
 - Kyle Agren
+- Kennion Black
 - James Chen
+- Livy Leavitt
+- Solo Pobee
 
 ## Deliverables
 
