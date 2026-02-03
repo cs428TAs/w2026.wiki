@@ -21,10 +21,10 @@ If you're seeing this, the wiki page exists.
 
 ### Deliverable 3: Requirements
 First demo (all with demo data):
-Commmand Line Interface
+Command Line Interface
 agents: 
 1. one agent for communicating between user and agents
-- allows you to contsrain what you are looking for, output prompt for the next agent
+- allows you to constrain what you are looking for, output prompt for the next agent
 2. one agent that transribes
 - takes audio and transcribes everything to text
 3. one agent for cleaning the data
@@ -34,17 +34,17 @@ agents:
 5. one agent for quality assurance 
 - makes sure words look correct and structure is correct and is parsable in a format like json
 
-how are we passings video files to the agent? 
-- ffmpeg 
+how are we passing audio/video files to the agent? 
+- ffmpeg for processing
 
 how are we running the agents?
 - docker (investigate)
 
-Enviroment variables
+Environment variables
 Should transcribe 5 minute videos
 
 Second demo:
-GUI (griado)
+GUI ([gradio](https://www.geeksforgeeks.org/artificial-intelligence/python-creating-user-interfaces-for-ai-models-using-gradio/))
 - Button for file drop
 - button for transcribe
 - lookup button
