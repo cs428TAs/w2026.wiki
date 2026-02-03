@@ -20,14 +20,44 @@ If you're seeing this, the wiki page exists.
 [Org chart](https://github.com/cs428TAs/w2026/wiki/AI-Transcriber-Roles-&-Responsibilities)
 
 ### Deliverable 3: Requirements
-#### First demo (all with demo data)
+First demo (all with demo data):
 Commmand Line Interface
-- 
-- 
--
-#### Second demo
+agents: 
+1. one agent for communicating between user and agents
+- allows you to contsrain what you are looking for, output prompt for the next agent
+2. one agent that transribes
+- takes audio and transcribes everything to text
+3. one agent for cleaning the data
+- takes the 1st agents raw data and cleans all words like oh, aw, etc
+4. one agent for summarizing the data
+- takes the 2nd agents cleaned data and summarizes it
+5. one agent for quality assurance 
+- makes sure words look correct and structure is correct and is parsable in a format like json
 
-#### Final demo
+how are we passings video files to the agent? 
+- ffmpeg 
+
+how are we running the agents?
+- docker (investigate)
+
+Enviroment variables
+Should transcribe 5 minute videos
+
+Second demo:
+GUI (griado)
+- Button for file drop
+- button for transcribe
+- lookup button
+- output
+
+Final demo:
+- multiple languages
+- voice chooser 
+- full transcription
+- file download
+- fix bugs
+- model selector
+- logo
 
 ## Summary of features
 * An end-to-end, multi-agent pipeline that turns raw interview audio into structured qualitative insights. The system:
