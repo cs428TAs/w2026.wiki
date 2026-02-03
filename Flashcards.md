@@ -61,11 +61,11 @@ Done
 * Client-Side Logic
 * Handle user interactions and state management for the front end.
 * Communicate with the Backend APIs to fetch and send deck and flashcard data.
+* Implement the shuffle algorithm and track user progress through card sets
 ### Backend Engineer: Mona
 * Server-Side Logic & APIs
 * Build and maintain the REST API endpoints that the frontend will call
 * Handle requests for creating, reading, updating, and deleting flashcard decks
-* Implement the shuffle algorithm and track user progress through card sets
 * Service Integration
 * Work with Jacob to design how data flows between the application and database
 * Write the logic that saves and retrieves decks, cards, and user progress
