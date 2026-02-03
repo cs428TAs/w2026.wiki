@@ -50,3 +50,24 @@ Tyler Driggs - Audio Director
 | UI/UX Design |Designs user flow, interfaces, and usability. |
 | Developer |Focuses on implementing the internal code of the systems|
  
+
+## Requirements
+**Demo 1**
+
+1. Basic level with simple walls
+2. A singular enemy that paths from left to right
+3. Ability to pick and place a defense onto the level
+
+**Demo 2**
+
+1. Enemies can pathfind dynamically based on placed defenses
+2. Traps are placeable and deal damage
+3. Enemies can die and gold is gained upon death
+4. Defenses cost gold to place.
+
+**Demo 3**
+
+1. Ability to play through multiple waves of enemies
+2. Ranged towers can damage enemies from a distance
+3. Enemies can destroy targetable defenses
+4. Art for all enemies and defenses
