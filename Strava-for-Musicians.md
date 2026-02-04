@@ -59,3 +59,10 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 ### Research (AI)
 * Researchers and decides API to use for AI features in app
 * Decides how to integrate AI seamlessly into app
+
+
+## Project Deliverables
+* [Deliverable 3 (Requirements)](url)
+
+## Status Reports
+* [Status Report 2](url)
