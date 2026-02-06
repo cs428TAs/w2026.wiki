@@ -45,6 +45,9 @@ That's this wiki. We will continue to keep it updated as time passes. 😄
 ### Status Check 1
 There wasn't a status check 1 this semester because of the lost monday. :)
 
+### Status Check 2
+
+[Status Check 2](https://docs.google.com/spreadsheets/d/17CLRsA0h12U3KOefc2O2omSiN3xbTA9TUCzwIAYgxF4/edit?usp=sharing)
 
 
 
