@@ -36,6 +36,10 @@ That's this wiki. We will continue to keep it updated as time passes. 😄
 
 [[Deliverable 2 RecipeBook]]
 
+### Deliverable 2 - Requirements
+
+[Requirements Document](https://docs.google.com/document/d/1km2xdC8uQeK6vv5WOeAgsE31_OUr3nEK3kzNldrqxI8/edit?usp=sharing)
+
 ## Status Checks
 
 ### Status Check 1
