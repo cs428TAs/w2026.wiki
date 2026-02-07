@@ -16,9 +16,9 @@ An AI audio transcriber that transcribes any audio content (especially interview
 - Solo Pobee
 
 ## Status Report
-- Status report 1
-- Status report 2
-- Status report 3
+- [Status report 2](https://docs.google.com/spreadsheets/d/14U8lCjLv0eCER-NlhhltSZeXFl0G2PjsT_HlN9vaVnk/edit?gid=0#gid=0)
+- [Status report 3](url)
+- [Status report 4](url)
 
 ## Deliverables
 
