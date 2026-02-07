@@ -17,7 +17,7 @@ An AI audio transcriber that transcribes any audio content (especially interview
 
 ## Status Report
 - [Status report 2](https://docs.google.com/spreadsheets/d/14U8lCjLv0eCER-NlhhltSZeXFl0G2PjsT_HlN9vaVnk/edit?gid=0#gid=0)
-- [Status report 3](url)
+- [Status report 3](https://docs.google.com/spreadsheets/d/14U8lCjLv0eCER-NlhhltSZeXFl0G2PjsT_HlN9vaVnk/edit?gid=1387876477#gid=1387876477)
 - [Status report 4](url)
 
 ## Deliverables
