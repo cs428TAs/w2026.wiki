@@ -31,3 +31,4 @@ Proposed by Eli Barton
 [Requirements Deliverable](https://docs.google.com/document/d/17vOK0Q17b3idZCbqFq65uiKql7QTzewRnwQNgpG5IGs/edit?usp=sharing)
 
 # Status Reports
+[Status Report 2](https://github.com/user-attachments/files/25156566/cs428-weekly-status-report-xlsx.xlsx)
