@@ -3,6 +3,9 @@
 
 An AI audio transcriber that transcribes any audio content (especially interviews, podcasts, and talks) into text files. The transcriber will transcribe the audio context into both the raw output and a more refined state, which cleans the content by refining it to remove any filler words or repeated hesitations while retaining the speakers tone, intent, and nuance. 
 
+## UI Mockup
+![UI sketch of the AI Audio Transcriber](images/ui-sketch.png)
+
 ## Team Members
 
 - Kyle Agren
