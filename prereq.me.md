@@ -24,3 +24,49 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 | QA/DevOps | <ul><li> Maintains CI/CD pipelines, testing frameworks, and cloud infrastructure </li><li> Executes manual and automated regression tests </li></ul> | <ul><li> Authority to block releases due to quality issues or failing tests </li></ul> | <ul><li>Project Manager: Reports on bug metrics, testing progress, and release readiness</li><li>Chief Architect: Collaborates to validate security requirements</li><li>Frontend/Backend Engineers: Logs defects for resolution and troubleshoots build/deployment failures</li></ul> |
 | Frontend Engineer |<ul><li>Develops and maintains frontend code</li></ul> | <ul><li>Makes decisions about frontend implementation</li></ul> | <ul><li>Project Manager: Updates PM on priorities and progress</li><li>Chief Architect: Collaborates to meet design and architectural specs</li><li>QA/DevOps: Coordinates to verify functionality, resolve issues, and support deployment</li><li>Backend Engineer: Communicates to connect frontend and backend code</li></ul>|
 | Backend Engineer |<ul><li>Builds and maintains backend services and APIs</li></ul> | <ul><li>Decides backend design and data models</li></ul> | <ul><li>Project Manager: Shares progress and priorities</li><li>Chief Architect: Aligns with architecture</li><li>QA/DevOps: Supports testing and deployment</li><li>Frontend Engineer: Coordinates API and data needs</li></ul>|
+
+## Requirements
+
+### Phase 1: Prototype Demo
+
+* **Static Rendering:** Render a pre-defined, hard-coded knowledge tree structure.
+* **Data Architecture:** Define and document the core data model.
+* **Visual Design:** Establish basic visual hierarchy and layout.
+
+
+### Phase 2: Work-in-Progress Demo
+
+* **Dynamic Rendering:** Generate tree structures from data inputs.
+* **Node Management:** Implement "Add Node" functionality with parent-child relationships.
+* **Relationship Mapping:** Create forward edges between nodes to represent dependencies/prerequisites.
+* **Interactivity:**
+    * Basic node selection and visual highlighting.
+    * Simple navigation between tree levels.
+
+
+### Phase 3: Final Demo
+
+* **Polished UI:**
+* **Advanced Graph Logic:** Implementation of back and side edges
+* **Data Searching:**
+    * Global search across all node titles.
+    * Filtering and sorting capabilities based on node properties.
+
+
+### Future Potential
+
+* **Persistence:** User authentication and persistent accounts to save progress.
+* **Personalization:** Create and manage personal subgraphs or custom views.
+* **Insights:** Analytics on learning paths and completion rates.
+* **AI Integration:** AI-suggested learning paths based on user goals.
+* **Ecosystem:** * Integration with external learning resources.
+    * Import/export functionality (JSON/Markdown).
+    * Version history or undo/redo
+* **Features for Taking Over the World**
+
+
+### Omissions
+
+* Multi-user collaboration features.
+* Sharing personal graphs with other users.
+* Dumb features
