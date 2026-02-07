@@ -28,6 +28,6 @@ Proposed by Eli Barton
 | QA | In charge of reviewing all code changes to see if it meets standards and are functioning. Has the authority to approve or reject any code change. |
 
 # Deliverables
-[Requirements Deliverable] (https://docs.google.com/document/d/17vOK0Q17b3idZCbqFq65uiKql7QTzewRnwQNgpG5IGs/edit?usp=sharing)
+[Requirements Deliverable](https://docs.google.com/document/d/17vOK0Q17b3idZCbqFq65uiKql7QTzewRnwQNgpG5IGs/edit?usp=sharing)
 
 # Status Reports
