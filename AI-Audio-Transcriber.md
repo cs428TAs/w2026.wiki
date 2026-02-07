@@ -20,44 +20,57 @@ If you're seeing this, the wiki page exists.
 [Org chart](https://github.com/cs428TAs/w2026/wiki/AI-Transcriber-Roles-&-Responsibilities)
 
 ### Deliverable 3: Requirements
-First demo (all with demo data):
-Command Line Interface
-agents: 
-1. one agent for communicating between user and agents
-- allows you to constrain what you are looking for, output prompt for the next agent
-2. one agent that transribes
-- takes audio and transcribes everything to text
-3. one agent for cleaning the data
-- takes the 1st agents raw data and cleans all words like oh, aw, etc
-4. one agent for summarizing the data
-- takes the 2nd agents cleaned data and summarizes it
-5. one agent for quality assurance 
-- makes sure words look correct and structure is correct and is parsable in a format like json
+### First demo:
+**Command-Line Interface (CLI)** with a multi-agent architecture.
+#### Agents
 
-how are we passing audio/video files to the agent? 
-- ffmpeg for processing
+1. **Coordinator Agent**
+   - Acts as the main point of contact between the user and the system
+   - Allows users to constrain what they are looking for
+   - Passes along the output prompt to the next agent in the flow
 
-how are we running the agents?
-- docker (investigate)
+2. **Transcription Agent**
+   - Takes audio and transcribes everything to text
 
-Environment variables
-Should transcribe 5 minute videos
+3. **Cleaning Agent**
+   - Takes the raw transcript produced by the Transcription Agent
+   - Removes filler words, verbal pauses, and repeated hesitations (e.g., “um,” “uh,” “oh”)
+   - Improves readability while preserving the original meaning, tone, and nuance of the speaker
 
-Second demo:
-GUI ([gradio](https://www.geeksforgeeks.org/artificial-intelligence/python-creating-user-interfaces-for-ai-models-using-gradio/))
-- Button for file drop
-- button for transcribe
-- lookup button
-- output
+4. **Summarization Agent**
+   - Uses the cleaned transcript as input
+   - Generates a concise summary that captures the main ideas and key points
+   - Reduces long-form content into an easier-to-digest overview
 
-Final demo:
-- multiple languages
-- voice chooser 
-- full transcription
-- file download
-- fix bugs
-- model selector
-- logo
+5. **Quality Assurance Agent**
+   - Reviews the cleaned transcript and summary for accuracy and consistency
+   - Checks grammar, structure, and formatting
+   - Ensures the final output is well-formed and machine-readable (e.g., valid JSON)
+
+#### Technical Considerations
+- Audio/video preprocessing: `ffmpeg`
+- Agent execution: Docker (to be investigated)
+- Environment variables (to be investigated)
+- Should support transcription of videos up to **5 minutes**
+
+### Second Demo
+
+**Graphical User Interface (GUI)** using [Gradio](https://www.geeksforgeeks.org/artificial-intelligence/python-creating-user-interfaces-for-ai-models-using-gradio/):
+
+- File upload button
+- Transcribe button
+- Lookup button
+- Output display
+
+### Final Demo
+
+- Multiple language support
+- Voice selection
+- Full transcription output
+- File download capability
+- Bug fixes and stability improvements
+- Model selector
+- Branding/logo
 
 ## Summary of features
 * An end-to-end, multi-agent pipeline that turns raw interview audio into structured qualitative insights. The system:
