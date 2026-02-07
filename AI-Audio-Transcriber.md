@@ -15,6 +15,11 @@ An AI audio transcriber that transcribes any audio content (especially interview
 - Livy Leavitt
 - Solo Pobee
 
+## Status Report
+- Status report 1
+- Status report 2
+- Status report 3
+
 ## Deliverables
 
 ### Deliverable 1
