@@ -71,3 +71,6 @@ Tyler Driggs - Audio Director
 2. Ranged towers can damage enemies from a distance
 3. Enemies can destroy targetable defenses
 4. Art for all enemies and defenses
+
+## Status Report
+[2/2/2026 - 2/9/2026](https://docs.google.com/spreadsheets/d/11DkSG3wh6QL6v8Z7D99gd-gsOn4hFJi927meWsFlPBU/edit?usp=sharing)
