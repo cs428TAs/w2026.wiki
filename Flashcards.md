@@ -72,3 +72,7 @@ Done
 * Handle image uploads and storage (probably using something like AWS S3 or similar cloud storage)
 * Connect all the pieces between the frontend and database
 * Deliverables responsible: API docs for Deliverable #5 (architecture/design documents), Test suite for Deliverable #6 (test plan), Working API for Deliverables #7, #8, and #9 (the demos)
+
+## Deliverable 3 - Requirements
+
+[Requirements](https://docs.google.com/document/d/1Lnfcwtinm1hFLiDn4v-ZGyKFxAcIDW67vCxvcb3Gndk/edit?usp=sharing)
