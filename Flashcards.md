@@ -21,6 +21,10 @@ Quizlet doesn't let you upload images without a subscription, AnkiWeb is too min
 
 # Source Code
 [TODO]
+
+# Status reports
+- [Status Report 2 (2/7)](https://docs.google.com/spreadsheets/d/1ky6mtBWv7KRABKhE9XdZ_YXCzFUL30wH/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
+
 # Deliverables
 ## Deliverable 1 - Wiki setup
 Done
