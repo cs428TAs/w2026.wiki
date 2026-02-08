@@ -70,3 +70,6 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 * Multi-user collaboration features.
 * Sharing personal graphs with other users.
 * Dumb features
+
+## Status Reports 
+- [Status Report 1](https://byu-my.sharepoint.com/:x:/g/personal/austi314_byu_edu/IQAY7norRLmsQ6jX_B1q2QnHAXsimpTtkZtG7ZWavLZEak4?e=hFgLAv)
