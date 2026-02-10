@@ -71,5 +71,10 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 * Sharing personal graphs with other users.
 * Dumb features
 
+## Charts
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/1FydvWiDn6UE_P3r6Iz5LA2uHNu1LX28mVkeg68KqOYc/edit?usp=sharing)
+- ![PERT Chart](https://github.com/user-attachments/assets/a0facbf8-ff34-4270-a512-078e21bfe6eb)
+
+
 ## Status Reports 
 - [Status Report 1](https://byu-my.sharepoint.com/:x:/g/personal/austi314_byu_edu/IQAY7norRLmsQ6jX_B1q2QnHAXsimpTtkZtG7ZWavLZEak4?e=hFgLAv)
