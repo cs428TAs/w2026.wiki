@@ -34,9 +34,9 @@ If you're seeing this, the wiki page exists.
 [Org chart](https://github.com/cs428TAs/w2026/wiki/AI-Transcriber-Roles-&-Responsibilities)
 
 ### **Deliverable 3**: Requirements
-### First demo:
+#### First demo:
 **Command-Line Interface (CLI)** with a multi-agent architecture.
-#### Agents
+##### Agents
 
 1. **Coordinator Agent**
    - Acts as the main point of contact between the user and the system
@@ -61,13 +61,13 @@ If you're seeing this, the wiki page exists.
    - Checks grammar, structure, and formatting
    - Ensures the final output is well-formed and machine-readable (e.g., valid JSON)
 
-#### Technical Considerations
+##### Technical Considerations
 - Audio/video preprocessing: `ffmpeg`
 - Agent execution: Docker (to be investigated)
 - Environment variables (to be investigated)
 - Should support transcription of videos up to **5 minutes**
 
-### Second Demo
+#### Second Demo
 
 **Graphical User Interface (GUI)** using [Gradio](https://www.geeksforgeeks.org/artificial-intelligence/python-creating-user-interfaces-for-ai-models-using-gradio/):
 
@@ -76,7 +76,7 @@ If you're seeing this, the wiki page exists.
 - Lookup button
 - Output display
 
-### Final Demo
+#### Final Demo
 
 - Multiple language support
 - Voice selection
