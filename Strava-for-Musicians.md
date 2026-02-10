@@ -63,8 +63,9 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 ## Project Deliverables
 * [Deliverable 3 (Requirements)](https://docs.google.com/document/d/1hqwD3SP3z3YV3QFOoa70umDmvRb7_id0vp0xMi_rBII/edit?usp=sharing)
+
 Deliverable 4:
-* ![PERT Chart](https://github.com/user-attachments/assets/5c4cbbc7-9a07-4a46-9cec-068098f001c0)
+![PERT Chart](https://github.com/user-attachments/assets/5c4cbbc7-9a07-4a46-9cec-068098f001c0)
 
 ## Status Reports
 * [Status Report 2 (2/2/26-2/9/26)](https://docs.google.com/spreadsheets/d/1SpJsntJ3RWMinQJDuVN_KdDz4M6oqzoN/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
