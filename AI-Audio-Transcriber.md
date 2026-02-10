@@ -87,8 +87,8 @@ If you're seeing this, the wiki page exists.
 - Branding/logo
 
 ### Deliverable 4: Gantt and PERT Charts
-[Gantt Chart](https://docs.google.com/spreadsheets/d/12LHmNlMh5b9k2xwcaUqb0BXNw0GeFkLYLl_KTtNrGAk/edit?usp=drive_link)
-[PERT Chart](https://drive.google.com/file/d/1fG2KdGdaFA3OYCIuLN1Jg5a_tJ5sZIGl/view?usp=drive_link)
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/12LHmNlMh5b9k2xwcaUqb0BXNw0GeFkLYLl_KTtNrGAk/edit?usp=drive_link)
+- [PERT Chart](https://drive.google.com/file/d/1fG2KdGdaFA3OYCIuLN1Jg5a_tJ5sZIGl/view?usp=drive_link)
 
 ---
 
