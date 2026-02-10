@@ -27,13 +27,13 @@ An AI audio transcriber that transcribes any audio content (especially interview
 
 ## Deliverables
 
-### Deliverable 1
+### **Deliverable 1**
 If you're seeing this, the wiki page exists.
 
-### Deliverable 2
+### **Deliverable 2**
 [Org chart](https://github.com/cs428TAs/w2026/wiki/AI-Transcriber-Roles-&-Responsibilities)
 
-### Deliverable 3: Requirements
+### **Deliverable 3**: Requirements
 ### First demo:
 **Command-Line Interface (CLI)** with a multi-agent architecture.
 #### Agents
@@ -86,7 +86,7 @@ If you're seeing this, the wiki page exists.
 - Model selector
 - Branding/logo
 
-### Deliverable 4: Gantt and PERT Charts
+### **Deliverable 4**: Gantt and PERT Charts
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/12LHmNlMh5b9k2xwcaUqb0BXNw0GeFkLYLl_KTtNrGAk/edit?usp=drive_link)
 - [PERT Chart](https://drive.google.com/file/d/1fG2KdGdaFA3OYCIuLN1Jg5a_tJ5sZIGl/view?usp=drive_link)
 
