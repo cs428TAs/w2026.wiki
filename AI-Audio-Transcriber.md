@@ -6,6 +6,7 @@ An AI audio transcriber that transcribes any audio content (especially interview
 ## UI Mockup
 <img width="959" height="719" alt="image" src="https://github.com/user-attachments/assets/cf00d57f-582e-41aa-9eca-03749f76d06f" />
 
+---
 
 ## Team Members
 
@@ -15,10 +16,14 @@ An AI audio transcriber that transcribes any audio content (especially interview
 - Livy Leavitt
 - Solo Pobee
 
+---
+
 ## Status Report
 - [Status report 2](https://docs.google.com/spreadsheets/d/14U8lCjLv0eCER-NlhhltSZeXFl0G2PjsT_HlN9vaVnk/edit?gid=0#gid=0)
 - [Status report 3](https://docs.google.com/spreadsheets/d/1sfexAHO1aw2ff7JIZAwq1n0jN_oDaJFYY5lVH0cMZps/edit?usp=drive_link)
 - [Status report 4](url)
+
+---
 
 ## Deliverables
 
@@ -80,6 +85,12 @@ If you're seeing this, the wiki page exists.
 - Bug fixes and stability improvements
 - Model selector
 - Branding/logo
+
+### Deliverable 4: Gantt and PERT Charts
+[Gantt Chart](https://docs.google.com/spreadsheets/d/12LHmNlMh5b9k2xwcaUqb0BXNw0GeFkLYLl_KTtNrGAk/edit?usp=drive_link)
+[PERT Chart](https://drive.google.com/file/d/1fG2KdGdaFA3OYCIuLN1Jg5a_tJ5sZIGl/view?usp=drive_link)
+
+---
 
 ## Summary of features
 * An end-to-end, multi-agent pipeline that turns raw interview audio into structured qualitative insights. The system:
