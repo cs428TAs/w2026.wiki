@@ -42,8 +42,8 @@ That's this wiki. We will continue to keep it updated as time passes. 😄
 
 ### Deliverable 3 -- PERT and Gantt Charts
 
-[PERT Chart](https://lucid.app/lucidspark/6f010555-034a-408e-a31a-8a6a3ec72209/edit?viewport_loc=-1263%2C-206%2C2923%2C1279%2C0_0&invitationId=inv_9de226b8-ba7a-43a3-b9b4-6c07b7ae2fc7)
-[Gantt Chart](https://lucid.app/lucidspark/7ad84a71-3f83-47aa-b470-5c54ab997d84/edit?viewport_loc=3637%2C1014%2C2954%2C1292%2CuDe-dIt-NWfS&invitationId=inv_5d996eb2-14e6-452b-b6f9-a8279fb52280)
+- [PERT Chart](https://lucid.app/lucidspark/6f010555-034a-408e-a31a-8a6a3ec72209/edit?viewport_loc=-1263%2C-206%2C2923%2C1279%2C0_0&invitationId=inv_9de226b8-ba7a-43a3-b9b4-6c07b7ae2fc7)
+- [Gantt Chart](https://lucid.app/lucidspark/7ad84a71-3f83-47aa-b470-5c54ab997d84/edit?viewport_loc=3637%2C1014%2C2954%2C1292%2CuDe-dIt-NWfS&invitationId=inv_5d996eb2-14e6-452b-b6f9-a8279fb52280)
 
 ## Status Checks
 
