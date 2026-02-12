@@ -40,6 +40,11 @@ That's this wiki. We will continue to keep it updated as time passes. 😄
 
 [Requirements Document](https://docs.google.com/document/d/1km2xdC8uQeK6vv5WOeAgsE31_OUr3nEK3kzNldrqxI8/edit?usp=sharing)
 
+### Deliverable 3 -- PERT and Gant Charts
+
+[PERT Chart](https://lucid.app/lucidspark/6f010555-034a-408e-a31a-8a6a3ec72209/edit?viewport_loc=-1263%2C-206%2C2923%2C1279%2C0_0&invitationId=inv_9de226b8-ba7a-43a3-b9b4-6c07b7ae2fc7)
+[Gant Chart]()
+
 ## Status Checks
 
 ### Status Check 1
