@@ -72,5 +72,12 @@ Tyler Driggs - Audio Director
 3. Enemies can destroy targetable defenses
 4. Art for all enemies and defenses
 
+**What our Game is will NOT have**
+1. Multiple levels, though it is a stretch goal
+2. Resource generation outside of defeating enemies for gold
+3. Out-of-level upgrades to defenses if there are even upgrades at all
+4. Procedurally generated map layouts
+5. Placeable units to aid in defense.  
+
 ## Status Report
 [2/2/2026 - 2/9/2026](https://docs.google.com/spreadsheets/d/11DkSG3wh6QL6v8Z7D99gd-gsOn4hFJi927meWsFlPBU/edit?usp=sharing)
