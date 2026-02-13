@@ -80,5 +80,5 @@ Tyler Driggs - Audio Director
 5. Placeable units to aid in defense.  
 
 ## Status Report
-[2/2/2026 - 2/7/2026](https://docs.google.com/spreadsheets/d/11DkSG3wh6QL6v8Z7D99gd-gsOn4hFJi927meWsFlPBU/edit?usp=sharing)
-[2/8/2026 - 2/14/2026](https://docs.google.com/spreadsheets/d/1psoYsl9SiEY97nd1bwYekWWXwJR4cuAq/edit?usp=sharing&ouid=105395597877969598463&rtpof=true&sd=true)
+1. [2/2/2026 - 2/7/2026](https://docs.google.com/spreadsheets/d/11DkSG3wh6QL6v8Z7D99gd-gsOn4hFJi927meWsFlPBU/edit?usp=sharing)
+2. [2/8/2026 - 2/14/2026](https://docs.google.com/spreadsheets/d/1psoYsl9SiEY97nd1bwYekWWXwJR4cuAq/edit?usp=sharing&ouid=105395597877969598463&rtpof=true&sd=true)
