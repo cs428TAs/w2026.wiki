@@ -66,6 +66,8 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 
 Deliverable 4:
 ![PERT Chart](https://github.com/user-attachments/assets/5c4cbbc7-9a07-4a46-9cec-068098f001c0)
+[Gantt Chart](https://lucid.app/lucidspark/f8eb292a-e5e2-4639-834e-020dadf2c8e8/edit?viewport_loc=3285%2C894%2C4027%2C2176%2CuDe-dIt-NWfS&invitationId=inv_6725d8cc-3b26-4909-b83a-105e90d3e803)
+[PERT Chart link](https://lucid.app/lucidchart/a094a9ce-1d14-4f9a-b887-281ca7f8ce95/edit?viewport_loc=-341%2C-96%2C1819%2C1024%2C0_0&invitationId=inv_fc08264e-0753-4c32-8514-be5716951737)
 
 ## Status Reports
 * [Status Report 2 (2/2/26-2/9/26)](https://docs.google.com/spreadsheets/d/1SpJsntJ3RWMinQJDuVN_KdDz4M6oqzoN/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
