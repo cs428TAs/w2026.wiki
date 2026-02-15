@@ -20,10 +20,11 @@ Quizlet doesn't let you upload images without a subscription, AnkiWeb is too min
 - Landon Whitaker
 
 # Source Code
-[TODO]
+[repository](https://github.com/MaxThePrisberry/flashcards)
 
 # Status reports
-- [Status Report 2 (2/7)](https://docs.google.com/spreadsheets/d/1ky6mtBWv7KRABKhE9XdZ_YXCzFUL30wH/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
+- [Weekly Status Report 2 (2/7)](https://docs.google.com/spreadsheets/d/1ky6mtBWv7KRABKhE9XdZ_YXCzFUL30wH/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
+- [Weekly Status Report 3 (2/14)](https://docs.google.com/spreadsheets/d/1z7RDPm3hVmznI-8m8iPVlmrFmRoaC737/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
 
 # Deliverables
 ## Deliverable 1 - Wiki setup
@@ -80,3 +81,9 @@ Done
 ## Deliverable 3 - Requirements
 
 [Requirements](https://docs.google.com/document/d/1Lnfcwtinm1hFLiDn4v-ZGyKFxAcIDW67vCxvcb3Gndk/edit?usp=sharing)
+## Deliverable 4 - Pert/Gantt Charts
+
+[Pert Chart](https://drive.google.com/file/d/1YxShDT8gU9vvh3yFxl5A3S1Y79f-yKLU/view?usp=sharing)
+
+[Gantt Chart](https://drive.google.com/file/d/1auvKZgKecWSJVRezf4CLn-cSOP1M16rv/view?usp=sharing)
+
