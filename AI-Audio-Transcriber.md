@@ -86,7 +86,7 @@ If you're seeing this, the wiki page exists.
 - Model selector
 - Branding/logo
 
-### What this project is NOT
+#### What this project is NOT
 
 - Hosted in the cloud
 - No public interface (meant as a local tool)
