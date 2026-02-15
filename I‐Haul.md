@@ -29,6 +29,9 @@ Proposed by Eli Barton
 
 # Deliverables
 [Requirements Deliverable](https://docs.google.com/document/d/17vOK0Q17b3idZCbqFq65uiKql7QTzewRnwQNgpG5IGs/edit?usp=sharing)
+PERT Chart
+<img width="2816" height="1536" alt="image" src="https://github.com/user-attachments/assets/3712dcef-4add-47c5-8f99-cc1104460f49" />
 
 # Status Reports
 [Status Report 2](https://github.com/user-attachments/files/25156566/cs428-weekly-status-report-xlsx.xlsx)
+[Status Report 3](https://docs.google.com/spreadsheets/d/1Hi35xAD-nW4esc6BTrlYP3ZHv_2nbzbaiYrrnuSU3IQ/edit?usp=sharing)
