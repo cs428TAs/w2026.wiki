@@ -29,8 +29,9 @@ Proposed by Eli Barton
 
 # Deliverables
 [Requirements Deliverable](https://docs.google.com/document/d/17vOK0Q17b3idZCbqFq65uiKql7QTzewRnwQNgpG5IGs/edit?usp=sharing)
+
 PERT Chart
-<img width="2816" height="1536" alt="image" src="https://github.com/user-attachments/assets/3712dcef-4add-47c5-8f99-cc1104460f49" />
+<img width="1408" height="836" alt="image" src="https://github.com/user-attachments/assets/3712dcef-4add-47c5-8f99-cc1104460f49" />
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1uj_0c6PPoY0bzFzUeIwKScVzNnUcCMEKPCD1GA7bW54/edit?gid=1047067722#gid=1047067722)
 
 # Status Reports
