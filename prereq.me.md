@@ -77,5 +77,8 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 ![PERT Chart](https://github.com/user-attachments/assets/a0facbf8-ff34-4270-a512-078e21bfe6eb)
 <br> (Units: team hours)
 
+## Architecture
+- [Arch & Design Document](https://docs.google.com/document/d/1rmqEatOEtBXy3PHaXjQyTJzCYz8RtdoGr0EWDHX7hIY/edit?usp=sharing)
+
 ## Status Reports 
 - [Status Report 1](https://byu-my.sharepoint.com/:x:/g/personal/austi314_byu_edu/IQAY7norRLmsQ6jX_B1q2QnHAXsimpTtkZtG7ZWavLZEak4?e=hFgLAv)
