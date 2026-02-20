@@ -35,5 +35,5 @@ PERT Chart
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1uj_0c6PPoY0bzFzUeIwKScVzNnUcCMEKPCD1GA7bW54/edit?gid=1047067722#gid=1047067722)
 
 # Status Reports
-[Status Report 2](https://github.com/user-attachments/files/25156566/cs428-weekly-status-report-xlsx.xlsx)
+[Status Report 2](https://docs.google.com/spreadsheets/d/1PgSzql8uQ0I0RnXQMyAszz2VtbfQSwLK0Q_Rk5pOxDk/edit?usp=sharing)
 [Status Report 3](https://docs.google.com/spreadsheets/d/1Hi35xAD-nW4esc6BTrlYP3ZHv_2nbzbaiYrrnuSU3IQ/edit?usp=sharing)
