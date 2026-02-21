@@ -87,3 +87,6 @@ Done
 
 [Gantt Chart](https://drive.google.com/file/d/1auvKZgKecWSJVRezf4CLn-cSOP1M16rv/view?usp=sharing)
 
+## Deliverable 5 - Architecture and Design
+
+[Arch & Design Document](https://docs.google.com/document/d/1C1J1YSXySkhPaRIXPdxmAy2S5yHyhJED/view?usp=sharing)
