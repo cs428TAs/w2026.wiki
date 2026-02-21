@@ -82,3 +82,5 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 
 ## Status Reports 
 - [Status Report 1](https://byu-my.sharepoint.com/:x:/g/personal/austi314_byu_edu/IQAY7norRLmsQ6jX_B1q2QnHAXsimpTtkZtG7ZWavLZEak4?e=hFgLAv)
+- [Status Report 2](https://1drv.ms/x/c/db851d98839634b6/IQBUpQ2y85RNRpR99LMeXISgAZMglrMQwgdJkJvBrl933K4)
+- [Status Report 3](https://1drv.ms/x/c/db851d98839634b6/IQASmos1ezvLRpXsTkd4SpD-AcXYyJ7_NVIg4sIcxxcHOo4)
