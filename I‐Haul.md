@@ -33,6 +33,7 @@ Proposed by Eli Barton
 PERT Chart
 <img width="1408" height="536" alt="image" src="https://github.com/user-attachments/assets/3712dcef-4add-47c5-8f99-cc1104460f49" />
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1uj_0c6PPoY0bzFzUeIwKScVzNnUcCMEKPCD1GA7bW54/edit?gid=1047067722#gid=1047067722)
+[Architecture and Design Document](https://docs.google.com/document/d/1AAeZX8-Z9bUyK0sRwGiErT9gAkVGLYXjdVlCV3zeCW4/edit?usp=sharing)
 
 # Status Reports
 [Status Report 2](https://docs.google.com/spreadsheets/d/1PgSzql8uQ0I0RnXQMyAszz2VtbfQSwLK0Q_Rk5pOxDk/edit?usp=sharing)
