@@ -79,6 +79,9 @@ Tyler Driggs - Audio Director
 * [PERT](https://github.com/mdf53/cs428_2d_dungeon/blob/e5709888db8da1884ffab90d6b695f7455da134c/Pert.pdf)
 * [Gantt](https://github.com/mdf53/cs428_2d_dungeon/blob/e5709888db8da1884ffab90d6b695f7455da134c/Gantt.pdf)
 
+## Architecture and Design
+* [Architecture Document](https://docs.google.com/document/d/1vcZG26yXvEbOYy2ZwlBk7k6Jv6NmNeWebfP2TIB7vcU/edit?usp=sharing)
+
 ## Status Report
 2. [2/2/2026 - 2/7/2026](https://docs.google.com/spreadsheets/d/11DkSG3wh6QL6v8Z7D99gd-gsOn4hFJi927meWsFlPBU/edit?usp=sharing)
 3. [2/8/2026 - 2/14/2026](https://docs.google.com/spreadsheets/d/1psoYsl9SiEY97nd1bwYekWWXwJR4cuAq/edit?usp=sharing&ouid=105395597877969598463&rtpof=true&sd=true)
