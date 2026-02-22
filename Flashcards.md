@@ -25,6 +25,7 @@ Quizlet doesn't let you upload images without a subscription, AnkiWeb is too min
 # Status reports
 - [Weekly Status Report 2 (2/7)](https://docs.google.com/spreadsheets/d/1ky6mtBWv7KRABKhE9XdZ_YXCzFUL30wH/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
 - [Weekly Status Report 3 (2/14)](https://docs.google.com/spreadsheets/d/1z7RDPm3hVmznI-8m8iPVlmrFmRoaC737/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
+- [Weekly Status Report 4 (2/21)](https://docs.google.com/spreadsheets/d/1YTegegPi8p5LLDvvxHmOxHHF8z5_HQI-/edit?usp=sharing&ouid=101267733408981208877&rtpof=true&sd=true)
 
 # Deliverables
 ## Deliverable 1 - Wiki setup
