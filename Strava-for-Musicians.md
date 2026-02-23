@@ -74,6 +74,9 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 * Deliverable 5:
 [Architecture Doc](https://docs.google.com/document/d/1yJd-QAPAI_dpCq9IVEC44dvy_P3tMLFu0osA4q5jU0g/edit?usp=sharing)
 
+* Deliverable 6:
+[Test/SQA Doc](https://docs.google.com/document/d/1PYOYDOIO5JJOFnWvf2WkJs_uyKtJI2Gj6sGltr3rknU/edit?usp=sharing)
+
 ## Status Reports
 * [Weekly status report #2](https://docs.google.com/spreadsheets/d/1SpJsntJ3RWMinQJDuVN_KdDz4M6oqzoN/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
 * [Weekly status report #3](https://docs.google.com/spreadsheets/d/1XDXGZ0EXaUg1nfZqOXM_RQnyAnsMhGk7/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
