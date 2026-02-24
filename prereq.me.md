@@ -80,6 +80,9 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 ## Architecture
 - [Arch & Design Document](https://docs.google.com/document/d/1rmqEatOEtBXy3PHaXjQyTJzCYz8RtdoGr0EWDHX7hIY/edit?usp=sharing)
 
+## Test/SQA
+- [Test plan and spec](https://docs.google.com/document/d/1BVZXEOhEWQ_wfVONArBl0TunPu-LujslV88vdqKbWTg/edit?usp=sharing)
+
 ## Status Reports 
 - Status Report 1 - dropped
 - [Status Report 2](https://byu-my.sharepoint.com/:x:/g/personal/austi314_byu_edu/IQAY7norRLmsQ6jX_B1q2QnHAXsimpTtkZtG7ZWavLZEak4?e=hFgLAv)
