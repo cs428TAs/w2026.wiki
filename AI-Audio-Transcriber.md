@@ -102,6 +102,9 @@ If you're seeing this, the wiki page exists.
 ### **Deliverable 5**: Architecture & Design
 - [Architecture & Design](https://docs.google.com/document/d/1Cg75FC4MFroJL1dr26E7An1w6ZllArlPxJj24Yp3rjA/edit?tab=t.0)
 
+### **Deliverable 6**: SQA
+- [SQA Plan](https://docs.google.com/document/d/1qTCueJyI0xao6QIX-A3p9r_kVPz4L2xFe9QW95yVofQ/edit?tab=t.0)
+
 ---
 
 ## Summary of features
