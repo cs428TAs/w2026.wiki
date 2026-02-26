@@ -49,6 +49,10 @@ That's this wiki. We will continue to keep it updated as time passes. 😄
 
 [Architecture and Design Doc](https://docs.google.com/document/d/1kdzobFsEUIztus5YQR-Kdz2aZ2db1mlS63PjFOzEuZ0/edit?usp=sharing)
 
+### Deliverable 5 -- Testing and SQA Doc
+
+[Testing and SQA Doc](https://docs.google.com/document/d/15XKYkjX4VuG-bSPTHucom2hBSQnjl1g7UYdOyFoqtW0/edit?usp=sharing)
+
 ## Status Checks
 
 ### Status Check 1
