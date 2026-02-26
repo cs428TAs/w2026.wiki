@@ -70,3 +70,6 @@ There wasn't a status check 1 this semester because of the lost monday. :)
 
 [Status Check 4](https://docs.google.com/spreadsheets/d/1NPbAdUiDcpgWvRmt1JEpdJ9Pa568GOiSOpVBDLp-L1Q/edit?usp=sharing)
 
+### Status Check 5
+
+[Status Check 5](https://docs.google.com/spreadsheets/d/1DlI1NowgVxK8x45qVDkU9ZAZ9o4Rv-vtMR8pXJWyoh4/edit?usp=sharing)
