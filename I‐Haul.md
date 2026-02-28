@@ -36,6 +36,8 @@ PERT Chart
 
 [Architecture and Design Document](https://docs.google.com/document/d/1AAeZX8-Z9bUyK0sRwGiErT9gAkVGLYXjdVlCV3zeCW4/edit?usp=sharing)
 
+[Test and SQA Document](https://docs.google.com/document/d/1zro_cCL9c2XlL6Jh6EulgAha_7heHbS5ojNuqEKWYaI/edit?usp=sharing)
+
 # Status Reports
 [Status Report 2](https://docs.google.com/spreadsheets/d/1PgSzql8uQ0I0RnXQMyAszz2VtbfQSwLK0Q_Rk5pOxDk/edit?usp=sharing)
 [Status Report 3](https://docs.google.com/spreadsheets/d/1Hi35xAD-nW4esc6BTrlYP3ZHv_2nbzbaiYrrnuSU3IQ/edit?usp=sharing)
