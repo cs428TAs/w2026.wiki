@@ -97,7 +97,7 @@ If you're seeing this, the wiki page exists.
 
 ### **Deliverable 4**: Gantt and PERT Charts
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/12LHmNlMh5b9k2xwcaUqb0BXNw0GeFkLYLl_KTtNrGAk/edit?usp=drive_link)
-- [PERT Chart](https://drive.google.com/file/d/1fG2KdGdaFA3OYCIuLN1Jg5a_tJ5sZIGl/view?usp=drive_link)
+- [PERT Chart](https://drive.google.com/file/d/1jieKf4IsfhZ8HHvFwg40Jexaf4Wgd-ML/view?usp=sharing)
 
 ### **Deliverable 5**: Architecture & Design
 - [Architecture & Design](https://docs.google.com/document/d/1Cg75FC4MFroJL1dr26E7An1w6ZllArlPxJj24Yp3rjA/edit?tab=t.0)
