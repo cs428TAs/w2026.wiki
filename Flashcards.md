@@ -94,4 +94,4 @@ Done
 
 ## Deiverable 6 - Test Plan and SQA
 
-[Test/SQA Document] (https://docs.google.com/document/d/12uL0WJN6rMU9gG07UhBpm8aj-OZleh4k/view?usp=sharing)
+[Test/SQA Document](https://docs.google.com/document/d/12uL0WJN6rMU9gG07UhBpm8aj-OZleh4k/view?usp=sharing)
