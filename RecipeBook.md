@@ -23,7 +23,7 @@ Proposed by Elaina Hales
 
 
 ## Source Code
-For team member convenience here's the repo with the source code. Note: Repo does not exist yet, to be added.
+For team member convenience here's the repo with the source code.
 [RecipeBook repo](https://github.com/tychart/recipebook/tree/main)
 
 ## Deliverables
@@ -73,3 +73,7 @@ There wasn't a status check 1 this semester because of the lost monday. :)
 ### Status Check 5
 
 [Status Check 5](https://docs.google.com/spreadsheets/d/1DlI1NowgVxK8x45qVDkU9ZAZ9o4Rv-vtMR8pXJWyoh4/edit?usp=sharing)
+
+### Status Check 6
+
+[Status Check 6](https://docs.google.com/spreadsheets/d/1IS1XITujrS8bddGnYxoG2xRBXevQDjZyqYsePtc1vB8/edit?usp=sharing)
