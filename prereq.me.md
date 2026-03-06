@@ -89,3 +89,4 @@ Self-directed learning is hard, in part because you don't know what you don't kn
 - [Status Report 3](https://1drv.ms/x/c/db851d98839634b6/IQBUpQ2y85RNRpR99LMeXISgAZMglrMQwgdJkJvBrl933K4)
 - [Status Report 4](https://1drv.ms/x/c/db851d98839634b6/IQASmos1ezvLRpXsTkd4SpD-AcXYyJ7_NVIg4sIcxxcHOo4)
 - [Status Report 5](https://1drv.ms/x/c/db851d98839634b6/IQCqE32ya9GTQ7Q9sf53pkXaAQUSUblY7YbgQYdOv34MdFo)
+- [Status Report 6](https://1drv.ms/x/c/db851d98839634b6/IQCE0lhdLtSHRL9ER_hO7NV9AVCJ0Oa1GpzonqgEEjqtYbI)
