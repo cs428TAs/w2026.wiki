@@ -83,4 +83,5 @@ If you play a musical instrument it is sometimes hard to keep track of your prog
 * [Weekly status report #4](https://docs.google.com/spreadsheets/d/1k8SZrqB_uYEfZUpDn9yNrx0plrI80g7l/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
 * [Weekly status report #5](https://docs.google.com/spreadsheets/d/1C46WsSg_-I41bF0KhMsItVgLtJVJQuLZ/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
 * [Weekly status report #6](https://docs.google.com/spreadsheets/d/1gVpLW8Wt5h6EPPzDgr90HbTgCZhUVsk6/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
+* [Weekly status report #7] (https://docs.google.com/spreadsheets/d/1N593yc8fDBkpFceOeIhfINfbO05NLXeS/edit?usp=sharing&ouid=105595971254049115532&rtpof=true&sd=true)
 
