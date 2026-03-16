@@ -44,3 +44,4 @@ PERT Chart
 [Status Report 4](https://docs.google.com/spreadsheets/d/1Atubj2kHTKOKU_bKXpt6I2WKiNuFKIeEu6BSts9snMo/edit?usp=sharing)
 [Status Report 5](https://docs.google.com/spreadsheets/d/1dHP6yUzLTJjSMf9ZX6IqpgXKnXeVJrcLM8iy5aeNkvk/edit?usp=sharing)
 [Status Report 6](https://docs.google.com/spreadsheets/d/1EG2XbyOYVzstuiPCsM_YrkqCbbxAw4ImC4DpuVQKQXg/edit?usp=sharing)
+[Status Report 7](https://docs.google.com/spreadsheets/d/1hsL6kMVLgFY08ywUmi19hpK7Hp_skieuS-m7IaNCviU/edit?usp=sharing)
