@@ -82,6 +82,10 @@ Tyler Driggs - Audio Director
 ## Architecture and Design
 * [Architecture Document](https://docs.google.com/document/d/1vcZG26yXvEbOYy2ZwlBk7k6Jv6NmNeWebfP2TIB7vcU/edit?usp=sharing)
 
+## Testing
+* [Testing plan for 2d dungeon team.pdf](https://github.com/user-attachments/files/26146606/Testing.plan.for.2d.dungeon.team.pdf)
+
+
 ## Status Report
 2. [2/2/2026 - 2/7/2026](https://docs.google.com/spreadsheets/d/11DkSG3wh6QL6v8Z7D99gd-gsOn4hFJi927meWsFlPBU/edit?usp=sharing)
 3. [2/8/2026 - 2/14/2026](https://docs.google.com/spreadsheets/d/1psoYsl9SiEY97nd1bwYekWWXwJR4cuAq/edit?usp=sharing&ouid=105395597877969598463&rtpof=true&sd=true)
