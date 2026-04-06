@@ -89,3 +89,7 @@ There wasn't a status check 1 this semester because of the lost monday. :)
 ### Status Check 9
 
 [Status Check 9](https://docs.google.com/spreadsheets/d/1_DsqW3ep_-g_sSJiZ2fOTY3ix1fYIArn1OeSUCbds98/edit?usp=sharing)
+
+### Status Check 10
+
+[Status Check 10](https://docs.google.com/spreadsheets/d/1r-jJ3fhsQpP7t56Amdd3CBWKXmjrP093NqybQXZzZFs/edit?usp=sharing)
